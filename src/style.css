@@ -93,6 +93,15 @@ kbd {
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
 }
 .menu { display: flex; flex-direction: column; gap: 14px; align-items: stretch; min-width: 260px; }
+.coffee {
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #fff;
+  opacity: 0.85;
+  text-align: center;
+  text-decoration: none;
+}
 .foot {
   position: absolute;
   bottom: 18px;
